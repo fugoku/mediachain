@@ -6,3 +6,4 @@ venv/
 *$py.class
 
 tmp/
+node_modules
